@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo — GameDex</title>
+  <meta name="description" content="Catálogo completo de videojogos do GameDex, com capa, ano de lançamento e descrição completa.">
+  <meta name="theme-color" content="#09060f">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2.2 28 9.1v13.8L16 29.8 4 22.9V9.1Z' fill='%237c3aed' stroke='%237c3aed' stroke-width='2.4' stroke-linejoin='round'/%3E%3Cpath d='M22.2 12.4A7 7 0 1 0 22.6 17.2H16.6' fill='none' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="stylesheet" href="css/catalogo.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Saltar para o conteúdo</a>
+
+  <!-- ============ CABEÇALHO (RF 03) ============
+       Este bloco é igual em todas as páginas: copiar tal como está.
+       O link ativo e o botão Entrar/Sair são tratados por js/app.js. -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="GameDex — página inicial">
+        <svg class="brand-mark" viewBox="0 0 32 32" width="34" height="34" aria-hidden="true">
+          <defs>
+            <linearGradient id="brandGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#d946ef"/>
+            </linearGradient>
+          </defs>
+          <path d="M16 2.2 28 9.1v13.8L16 29.8 4 22.9V9.1Z" fill="url(#brandGrad)" stroke="url(#brandGrad)" stroke-width="2.4" stroke-linejoin="round"/>
+          <path d="M22.2 12.4A7 7 0 1 0 22.6 17.2H16.6" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="22.4" cy="9.4" r="1.7" fill="#f5d0fe"/>
+        </svg>
+        <span class="brand-name">Game<span>Dex</span></span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+        <span class="bars" aria-hidden="true"></span>
+      </button>
+
+      <nav class="nav" id="menu" aria-label="Navegação principal">
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="catalogo.html">Catálogo</a></li>
+          <li><a href="pesquisa.html">Pesquisa</a></li>
+          <li><a href="favoritos.html">Favoritos</a></li>
+          <li><a href="perfil.html">Perfil</a></li>
+          <li><a href="login.html" class="nav-cta" id="auth-link">Entrar</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo" tabindex="-1">
+    <section class="cat-hero">
+      <div class="container">
+        <p class="eyebrow">Catálogo GameDex</p>
+        <h1 class="section-title">Todos os <span class="text-grad">videojogos</span></h1>
+        <p class="section-sub">Clica num jogo para ver a ficha completa.</p>
+
+        <form class="cat-search" role="search" onsubmit="return false" aria-label="Pesquisa de jogos">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+          <input type="search" placeholder="Pesquisar jogos..." aria-label="Pesquisar jogos">
+        </form>
+        <p class="cat-count"><strong id="cat-count">45</strong> jogos no catálogo</p>
+      </div>
+    </section>
+
+    <section class="section cat-section" aria-label="Lista de jogos">
+      <div class="container">
+        <div class="cat-grid" id="cat-grid">
+          <noscript><p class="notice">Ativa o JavaScript para ver o catálogo.</p></noscript>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ RODAPÉ ============ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="index.html" aria-label="GameDex — página inicial">
+          <svg class="brand-mark" viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path d="M16 2.2 28 9.1v13.8L16 29.8 4 22.9V9.1Z" fill="url(#brandGrad)" stroke="url(#brandGrad)" stroke-width="2.4" stroke-linejoin="round"/>
+          <path d="M22.2 12.4A7 7 0 1 0 22.6 17.2H16.6" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="22.4" cy="9.4" r="1.7" fill="#f5d0fe"/></svg>
+          <span class="brand-name">Game<span>Dex</span></span>
+        </a>
+        <p>Catálogo de videojogos.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Navegação do rodapé">
+        <a href="catalogo.html">Catálogo</a>
+        <a href="pesquisa.html">Pesquisa</a>
+        <a href="favoritos.html">Favoritos</a>
+        <a href="perfil.html">Perfil</a>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year">2026</span> GameDex · Projeto académico</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/catalogo.js"></script>
+</body>
+</html>
